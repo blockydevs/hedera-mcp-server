@@ -57,7 +57,7 @@
     "qrcode": "^1.5.4",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
-    "typeorm": "^0.3.31",
+    "typeorm": "^1.1.4",
     "zod": "^4.6.7"
   },
   "keywords": [
@@ -80,7 +80,7 @@
     "prettier": "^3.5.1",
     "supertest": "^7.2.2",
     "typescript": "^5.8.3",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^4.1.12"
   },
   "overrides": {
